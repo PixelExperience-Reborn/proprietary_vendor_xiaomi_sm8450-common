@@ -9,11 +9,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8450-common/proprietary/product/etc/permissions/UimGba.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/UimGba.xml \
     vendor/xiaomi/sm8450-common/proprietary/product/etc/permissions/UimGbaManager.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/UimGbaManager.xml \
     vendor/xiaomi/sm8450-common/proprietary/product/etc/permissions/UimService.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/UimService.xml \
-    vendor/xiaomi/sm8450-common/proprietary/product/fonts/MiSansArabicVF.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/MiSansArabicVF.ttf \
-    vendor/xiaomi/sm8450-common/proprietary/product/fonts/MiSansLatinVF.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/MiSansLatinVF.ttf \
-    vendor/xiaomi/sm8450-common/proprietary/product/fonts/MiSansTCVF.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/MiSansTCVF.ttf \
-    vendor/xiaomi/sm8450-common/proprietary/product/fonts/MiSansTibetanVF.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/MiSansTibetanVF.ttf \
-    vendor/xiaomi/sm8450-common/proprietary/product/fonts/MiSansVF.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/MiSansVF.ttf \
     vendor/xiaomi/sm8450-common/proprietary/system_ext/etc/permissions/com.qti.dpmframework.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qti.dpmframework.xml \
     vendor/xiaomi/sm8450-common/proprietary/system_ext/etc/permissions/dpmapi.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/dpmapi.xml \
     vendor/xiaomi/sm8450-common/proprietary/system_ext/etc/permissions/qcrilhook.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qcrilhook.xml \
