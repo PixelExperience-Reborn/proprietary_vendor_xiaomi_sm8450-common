@@ -2104,7 +2104,7 @@ cc_prebuilt_library_shared {
                 "libhardware_legacy",
                 "libaudiocloudctrl",
                 "gyro_fusion_interface",
-                "libstagefright_foundation",
+                "libsfoundation_v31",
                 "libtinyalsa",
                 "libxlog",
                 "libmisight",
