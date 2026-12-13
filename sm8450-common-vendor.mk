@@ -324,6 +324,10 @@ PRODUCT_PACKAGES += \
     libQSEEComAPI \
     libQTEEConnector_listener \
     libQtiRilLoadable \
+    lib_bt_aptx \
+    lib_bt_ble \
+    lib_bt_bundle \
+    lib_bt_lhdc \
     libadm \
     libadsp_default_listener \
     libadsprpc \
