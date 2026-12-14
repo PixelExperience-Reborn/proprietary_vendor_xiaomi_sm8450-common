@@ -4796,6 +4796,7 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
+                "libui_shim",
             ],
         },
     },
